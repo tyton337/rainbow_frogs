@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "rainbow_frogs:block/goldenrod_froglight_top",
+    "side": "rainbow_frogs:block/goldenrod_froglight_side"
+  }
+}

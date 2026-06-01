@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "rainbow_frogs:cerulean_froglight_block"
+    },
+    "G": {
+      "item": "minecraft:verdant_froglight"
+    },
+    "O": {
+      "item": "minecraft:ochre_froglight"
+    },
+    "R": {
+      "item": "rainbow_frogs:vermillion_froglight_block"
+    },
+    "T": {
+      "item": "minecraft:tadpole_bucket"
+    },
+    "V": {
+      "item": "minecraft:pearlescent_froglight"
+    },
+    "Y": {
+      "item": "rainbow_frogs:goldenrod_froglight_block"
+    }
+  },
+  "pattern": [
+    "R G",
+    "OTB",
+    "Y V"
+  ],
+  "result": {
+    "item": "rainbow_frogs:rainbow_tadpole_bucket"
+  },
+  "show_notification": true
+}
