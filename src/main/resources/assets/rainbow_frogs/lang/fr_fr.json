@@ -1,0 +1,17 @@
+{
+  "itemgroup.rainbow_frogs.rainbow_frogs_group": "Grenouilles arc-en-ciel",
+  "block.rainbow_frogs.cerulean_froglight_block": "Grenouillère céruléenne",
+  "block.rainbow_frogs.goldenrod_froglight_block": "Grenouillère solidage",
+  "block.rainbow_frogs.vermillion_froglight_block": "Grenouillère vermillon",
+  "block.rainbow_frogs.rainbow_frogspawn": "Œufs de grenouille arc-en-ciel",
+  "entity.rainbow_frogs.rainbow_frog": "Grenouille arc-en-ciel",
+  "entity.rainbow_frogs.rainbow_tadpole": "Têtard arc-en-ciel",
+  "item.rainbow_frogs.rainbow_tadpole_bucket": "Seau avec têtard arc-en-ciel",
+  "item.rainbow_frogs.temperate_frog_spawn_egg": "Œuf d'apparition de grenouille des vergers",
+  "item.rainbow_frogs.warm_frog_spawn_egg": "Œuf d'apparition de grenouille blanche",
+  "item.rainbow_frogs.cold_frog_spawn_egg": "Œuf d'apparition de grenouille verte",
+  "item.rainbow_frogs.red_poison_frog_spawn_egg": "Œuf d'apparition de grenouille venimeuse rouge",
+  "item.rainbow_frogs.blue_poison_dart_frog_spawn_egg": "Œuf d'apparition de dendrobate bleu",
+  "item.rainbow_frogs.bumblebee_frog_spawn_egg": "Œuf d'apparition de grenouille bourdon",
+  "item.rainbow_frogs.rainbow_frog_spawn_egg": "Œuf d'apparition de grenouille arc-en-ciel"
+}

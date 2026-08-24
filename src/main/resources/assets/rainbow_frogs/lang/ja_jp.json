@@ -1,0 +1,17 @@
+{
+  "itemgroup.rainbow_frogs.rainbow_frogs_group": "レインボーカラーのカエル",
+  "block.rainbow_frogs.cerulean_froglight_block": "セルリアンのフロッグライト",
+  "block.rainbow_frogs.goldenrod_froglight_block": "ゴールデンロッドのフロッグライト",
+  "block.rainbow_frogs.vermillion_froglight_block": "バーミリオンのフロッグライト",
+  "block.rainbow_frogs.rainbow_frogspawn": "レインボーカラーのカエルの卵",
+  "entity.rainbow_frogs.rainbow_frog": "レインボーカラーのカエル",
+  "entity.rainbow_frogs.rainbow_tadpole": "レインボーカラーのおたまじゃくし",
+  "item.rainbow_frogs.rainbow_tadpole_bucket": "レインボーカラーのおたまじゃくし入りのバケツ",
+  "item.rainbow_frogs.temperate_frog_spawn_egg": "温帯のカエルのスポーンエッグ",
+  "item.rainbow_frogs.warm_frog_spawn_egg": "熱帯のカエルのスポーンエッグ",
+  "item.rainbow_frogs.cold_frog_spawn_egg": "寒冷地のカエルのスポーンエッグ",
+  "item.rainbow_frogs.red_poison_frog_spawn_egg": "イチゴヤドクガエルのスポーンエッグ",
+  "item.rainbow_frogs.blue_poison_dart_frog_spawn_egg": "コバルトヤドクガエルのスポーンエッグ",
+  "item.rainbow_frogs.bumblebee_frog_spawn_egg": "キオビヤドクガエルのスポーンエッグ",
+  "item.rainbow_frogs.rainbow_frog_spawn_egg": "レインボーカラーのカエルのスポーンエッグ"
+}

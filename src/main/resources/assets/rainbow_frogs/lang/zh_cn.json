@@ -1,0 +1,17 @@
+{
+  "itemgroup.rainbow_frogs.rainbow_frogs_group": "彩虹蛙",
+  "block.rainbow_frogs.cerulean_froglight_block": "蔚蓝蛙明灯",
+  "block.rainbow_frogs.goldenrod_froglight_block": "一枝黄花蛙明灯",
+  "block.rainbow_frogs.vermillion_froglight_block": "朱红蛙明灯",
+  "block.rainbow_frogs.rainbow_frogspawn": "彩虹蛙卵",
+  "entity.rainbow_frogs.rainbow_frog": "彩虹蛙",
+  "entity.rainbow_frogs.rainbow_tadpole": "彩虹蝌蚪",
+  "item.rainbow_frogs.rainbow_tadpole_bucket": "彩虹蝌蚪桶",
+  "item.rainbow_frogs.temperate_frog_spawn_egg": "温带蛙刷怪蛋",
+  "item.rainbow_frogs.warm_frog_spawn_egg": "热带蛙刷怪蛋",
+  "item.rainbow_frogs.cold_frog_spawn_egg": "寒带蛙刷怪蛋",
+  "item.rainbow_frogs.red_poison_frog_spawn_egg": "红毒蛙刷怪蛋",
+  "item.rainbow_frogs.blue_poison_dart_frog_spawn_egg": "蓝色箭毒蛙刷怪蛋",
+  "item.rainbow_frogs.bumblebee_frog_spawn_egg": "大黄蜂蛙刷怪蛋",
+  "item.rainbow_frogs.rainbow_frog_spawn_egg": "彩虹蛙刷怪蛋"
+}

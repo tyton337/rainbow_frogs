@@ -1,0 +1,17 @@
+{
+  "itemgroup.rainbow_frogs.rainbow_frogs_group": "Regenbogenfrösche",
+  "block.rainbow_frogs.cerulean_froglight_block": "Azurblaues Froschlicht",
+  "block.rainbow_frogs.goldenrod_froglight_block": "Goldruten-Froschlicht",
+  "block.rainbow_frogs.vermillion_froglight_block": "Zinnoberrotes Froschlicht",
+  "block.rainbow_frogs.rainbow_frogspawn": "Regenbogenfroschlaich",
+  "entity.rainbow_frogs.rainbow_frog": "Regenbogenfrosch",
+  "entity.rainbow_frogs.rainbow_tadpole": "Regenbogenkaulquappe",
+  "item.rainbow_frogs.rainbow_tadpole_bucket": "Regenbogenkaulquappeneimer",
+  "item.rainbow_frogs.temperate_frog_spawn_egg": "Gemäßigtes-Frosch-Spawn-Ei",
+  "item.rainbow_frogs.warm_frog_spawn_egg": "Warmes-Frosch-Spawn-Ei",
+  "item.rainbow_frogs.cold_frog_spawn_egg": "Kaltes-Frosch-Spawn-Ei",
+  "item.rainbow_frogs.red_poison_frog_spawn_egg": "Erdbeerfröschchen-Spawn-Ei",
+  "item.rainbow_frogs.blue_poison_dart_frog_spawn_egg": "Blauer-Baumsteiger-Spawn-Ei",
+  "item.rainbow_frogs.bumblebee_frog_spawn_egg": "Gelbgebänderter-Baumsteiger-Spawn-Ei",
+  "item.rainbow_frogs.rainbow_frog_spawn_egg": "Regenbogenfrosch-Spawn-Ei"
+}

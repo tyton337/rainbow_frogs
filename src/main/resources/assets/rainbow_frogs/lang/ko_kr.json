@@ -1,0 +1,17 @@
+{
+  "itemgroup.rainbow_frogs.rainbow_frogs_group": "무지개 개구리",
+  "block.rainbow_frogs.cerulean_froglight_block": "세룰리안 개구리불",
+  "block.rainbow_frogs.goldenrod_froglight_block": "골든로드 개구리불",
+  "block.rainbow_frogs.vermillion_froglight_block": "버밀리언 개구리불",
+  "block.rainbow_frogs.rainbow_frogspawn": "무지개 개구리 알",
+  "entity.rainbow_frogs.rainbow_frog": "무지개 개구리",
+  "entity.rainbow_frogs.rainbow_tadpole": "무지개 올챙이",
+  "item.rainbow_frogs.rainbow_tadpole_bucket": "무지개 올챙이가 담긴 양동이",
+  "item.rainbow_frogs.temperate_frog_spawn_egg": "온대 개구리 생성 알",
+  "item.rainbow_frogs.warm_frog_spawn_egg": "열대 개구리 생성 알",
+  "item.rainbow_frogs.cold_frog_spawn_egg": "한대 개구리 생성 알",
+  "item.rainbow_frogs.red_poison_frog_spawn_egg": "붉은독개구리 생성 알",
+  "item.rainbow_frogs.blue_poison_dart_frog_spawn_egg": "파란독화살개구리 생성 알",
+  "item.rainbow_frogs.bumblebee_frog_spawn_egg": "호박벌개구리 생성 알",
+  "item.rainbow_frogs.rainbow_frog_spawn_egg": "무지개 개구리 생성 알"
+}

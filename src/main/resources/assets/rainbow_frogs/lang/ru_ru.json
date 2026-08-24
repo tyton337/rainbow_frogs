@@ -1,0 +1,17 @@
+{
+  "itemgroup.rainbow_frogs.rainbow_frogs_group": "Радужные лягушки",
+  "block.rainbow_frogs.cerulean_froglight_block": "Лазурный кваколайт",
+  "block.rainbow_frogs.goldenrod_froglight_block": "Золотарниковый кваколайт",
+  "block.rainbow_frogs.vermillion_froglight_block": "Киноварный кваколайт",
+  "block.rainbow_frogs.rainbow_frogspawn": "Радужная лягушачья икра",
+  "entity.rainbow_frogs.rainbow_frog": "Радужная лягушка",
+  "entity.rainbow_frogs.rainbow_tadpole": "Радужный головастик",
+  "item.rainbow_frogs.rainbow_tadpole_bucket": "Ведро с радужным головастиком",
+  "item.rainbow_frogs.temperate_frog_spawn_egg": "Яйцо призыва болотной лягушки",
+  "item.rainbow_frogs.warm_frog_spawn_egg": "Яйцо призыва тропической лягушки",
+  "item.rainbow_frogs.cold_frog_spawn_egg": "Яйцо призыва снежной лягушки",
+  "item.rainbow_frogs.red_poison_frog_spawn_egg": "Яйцо призыва красной ядовитой лягушки",
+  "item.rainbow_frogs.blue_poison_dart_frog_spawn_egg": "Яйцо призыва голубого древолаза",
+  "item.rainbow_frogs.bumblebee_frog_spawn_egg": "Яйцо призыва лягушки-шмеля",
+  "item.rainbow_frogs.rainbow_frog_spawn_egg": "Яйцо призыва радужной лягушки"
+}
