@@ -13,14 +13,17 @@ import net.minecraft.entity.passive.FrogEntity;
 import net.minecraft.util.Identifier;
 
 public class RainbowFrogOverlayLayer extends FeatureRenderer<FrogEntity, FrogEntityModel<FrogEntity>> {
-  private static final Identifier OVERLAY_TEXTURE = new Identifier(RainbowFrogs.MOD_ID, "textures/entity/frog/rainbow_frog_overlay.png");
+  private static final Identifier OVERLAY_TEXTURE = new Identifier(RainbowFrogs.MOD_ID, "textures/entity/frog" +
+      "/rainbow_frog_overlay.png");
 
   public RainbowFrogOverlayLayer(FeatureRendererContext<FrogEntity, FrogEntityModel<FrogEntity>> context) {
     super(context);
   }
 
   @Override
-  public void render(MatrixStack matrices, VertexConsumerProvider vertexConsumers, int light, FrogEntity entity, float limbAngle, float limbDistance, float tickDelta, float animationProgress, float headYaw, float headPitch) {
+  public void render(MatrixStack matrices, VertexConsumerProvider vertexConsumers, int light, FrogEntity entity,
+                     float limbAngle, float limbDistance, float tickDelta, float animationProgress, float headYaw,
+                     float headPitch) {
     if (!entity.isInvisible()) {
       VertexConsumer vertexConsumer = vertexConsumers.getBuffer(RenderLayer.getEntityCutoutNoCull(OVERLAY_TEXTURE));
       this.getContextModel().render(matrices, vertexConsumer, light, OverlayTexture.DEFAULT_UV, 1.0f, 1.0f, 1.0f, 1.0f);

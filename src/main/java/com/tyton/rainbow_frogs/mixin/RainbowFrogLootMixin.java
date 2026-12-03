@@ -41,8 +41,7 @@ public class RainbowFrogLootMixin {
             case 4 -> froglightToDrop = new ItemStack(ModBlocks.CERULEAN_FROGLIGHT_BLOCK);
             default -> froglightToDrop = new ItemStack(Items.PEARLESCENT_FROGLIGHT);
           }
-        }
-        else if (attacker instanceof FrogEntity standardFrog) {
+        } else if (attacker instanceof FrogEntity standardFrog) {
           var frogVariantRegistry = serverWorld.getRegistryManager().get(RegistryKeys.FROG_VARIANT);
           FrogVariant blueVariantInstance = frogVariantRegistry.get(ModVariants.BLUE_POISON_DART);
           FrogVariant redVariantInstance = frogVariantRegistry.get(ModVariants.RED_POISON);
@@ -82,8 +81,7 @@ public class RainbowFrogLootMixin {
       if (attacker != null) {
         if (attacker instanceof RainbowFrogEntity) {
           ci.cancel();
-        }
-        else if (attacker instanceof FrogEntity standardFrog && victim.getWorld() instanceof ServerWorld serverWorld) {
+        } else if (attacker instanceof FrogEntity standardFrog && victim.getWorld() instanceof ServerWorld serverWorld) {
           var frogVariantRegistry = serverWorld.getRegistryManager().get(RegistryKeys.FROG_VARIANT);
           FrogVariant blueVariantInstance = frogVariantRegistry.get(ModVariants.BLUE_POISON_DART);
           FrogVariant redVariantInstance = frogVariantRegistry.get(ModVariants.RED_POISON);

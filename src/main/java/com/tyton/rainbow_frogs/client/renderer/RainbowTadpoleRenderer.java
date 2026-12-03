@@ -9,7 +9,8 @@ import net.minecraft.util.Identifier;
 
 public class RainbowTadpoleRenderer extends AbstractRainbowRenderer<TadpoleEntity, TadpoleEntityModel<TadpoleEntity>> {
   private static final String TEXTURE_FILTER = "rainbow_tadpole";
-  private static final Identifier BASE_TEXTURE = new Identifier(RainbowFrogs.MOD_ID, "textures/entity/tadpole/rainbow_tadpole.png");
+  private static final Identifier BASE_TEXTURE = new Identifier(RainbowFrogs.MOD_ID, "textures/entity/tadpole" +
+      "/rainbow_tadpole.png");
 
   public RainbowTadpoleRenderer(EntityRendererFactory.Context context) {
     super(context, new TadpoleEntityModel<>(context.getPart(EntityModelLayers.TADPOLE)), 0.14F, TEXTURE_FILTER);

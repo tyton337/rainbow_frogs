@@ -25,7 +25,9 @@ public class VariantSpawnEggItem extends SpawnEggItem {
   }
 
   @Override
-  public net.minecraft.util.TypedActionResult<ItemStack> use(net.minecraft.world.World world, net.minecraft.entity.player.PlayerEntity user, net.minecraft.util.Hand hand) {
+  public net.minecraft.util.TypedActionResult<ItemStack> use(net.minecraft.world.World world,
+                                                             net.minecraft.entity.player.PlayerEntity user,
+                                                             net.minecraft.util.Hand hand) {
     injectVariantNbt(user.getStackInHand(hand));
     return super.use(world, user, hand);
   }

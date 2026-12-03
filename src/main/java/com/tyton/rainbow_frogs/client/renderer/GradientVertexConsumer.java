@@ -1,6 +1,7 @@
 package com.tyton.rainbow_frogs.client.renderer;
 
 import net.minecraft.client.render.VertexConsumer;
+
 import java.awt.Color;
 
 public class GradientVertexConsumer implements VertexConsumer {
@@ -40,10 +41,33 @@ public class GradientVertexConsumer implements VertexConsumer {
     return this.parent.color(rainbowR, rainbowG, rainbowB, 255);
   }
 
-  @Override public VertexConsumer overlay(int u, int v) { return this.parent.overlay(u, v); }
-  @Override public VertexConsumer light(int u, int v) { return this.parent.light(u, v); }
-  @Override public VertexConsumer normal(float x, float y, float z) { return this.parent.normal(x, y, z); }
-  @Override public void next() { this.parent.next(); }
-  @Override public void fixedColor(int r, int g, int b, int a) { this.parent.fixedColor(r, g, b, a); }
-  @Override public void unfixColor() { this.parent.unfixColor(); }
+  @Override
+  public VertexConsumer overlay(int u, int v) {
+    return this.parent.overlay(u, v);
+  }
+
+  @Override
+  public VertexConsumer light(int u, int v) {
+    return this.parent.light(u, v);
+  }
+
+  @Override
+  public VertexConsumer normal(float x, float y, float z) {
+    return this.parent.normal(x, y, z);
+  }
+
+  @Override
+  public void next() {
+    this.parent.next();
+  }
+
+  @Override
+  public void fixedColor(int r, int g, int b, int a) {
+    this.parent.fixedColor(r, g, b, a);
+  }
+
+  @Override
+  public void unfixColor() {
+    this.parent.unfixColor();
+  }
 }

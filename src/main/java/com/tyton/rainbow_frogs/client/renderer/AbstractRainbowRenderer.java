@@ -14,13 +14,15 @@ public abstract class AbstractRainbowRenderer<T extends MobEntity, M extends Ent
 
   private final String keywordFilter;
 
-  public AbstractRainbowRenderer(EntityRendererFactory.Context context, M model, float shadowRadius, String keywordFilter) {
+  public AbstractRainbowRenderer(EntityRendererFactory.Context context, M model, float shadowRadius,
+                                 String keywordFilter) {
     super(context, model, shadowRadius);
     this.keywordFilter = keywordFilter;
   }
 
   @Override
-  public void render(T entity, float f, float g, MatrixStack matrixStack, VertexConsumerProvider vertexConsumerProvider, int i) {
+  public void render(T entity, float f, float g, MatrixStack matrixStack,
+                     VertexConsumerProvider vertexConsumerProvider, int i) {
     final long time = System.currentTimeMillis();
     Identifier texture = this.getTexture(entity);
 

@@ -89,7 +89,7 @@ public class FrogEggLayMixin {
 
   @Inject(method = "writeCustomDataToNbt", at = @At("TAIL"))
   private void savePregnancyState(NbtCompound nbt, CallbackInfo ci) {
-    if ((FrogEntity)(Object)this instanceof RainbowFrogEntity) return;
+    if ((FrogEntity) (Object) this instanceof RainbowFrogEntity) return;
     nbt.putBoolean("rainbow_frogs$wasPregnant", rainbow_frogs$wasPregnant);
     if (rainbow_frogs$mateVariant != null) {
       FrogEntity frog = (FrogEntity) (Object) this;
@@ -104,7 +104,7 @@ public class FrogEggLayMixin {
 
   @Inject(method = "readCustomDataFromNbt", at = @At("TAIL"))
   private void loadPregnancyState(NbtCompound nbt, CallbackInfo ci) {
-    if ((FrogEntity)(Object)this instanceof RainbowFrogEntity) return;
+    if ((FrogEntity) (Object) this instanceof RainbowFrogEntity) return;
     if (nbt.contains("rainbow_frogs$wasPregnant")) {
       rainbow_frogs$wasPregnant = nbt.getBoolean("rainbow_frogs$wasPregnant");
     }
@@ -118,17 +118,17 @@ public class FrogEggLayMixin {
     FrogVariant warm = FrogVariant.WARM;
     FrogVariant temperate = FrogVariant.TEMPERATE;
 
-    FrogVariant blueDart  = registry.get(ModVariants.BLUE_POISON_DART);
+    FrogVariant blueDart = registry.get(ModVariants.BLUE_POISON_DART);
     FrogVariant redPoison = registry.get(ModVariants.RED_POISON);
     FrogVariant bumblebee = registry.get(ModVariants.BUMBLEBEE);
 
-    if (hasParent(a, b, blueDart))  return "blue_poison_dart";
+    if (hasParent(a, b, blueDart)) return "blue_poison_dart";
     if (hasParent(a, b, redPoison)) return "red_poison";
     if (hasParent(a, b, bumblebee)) return "bumblebee";
 
-    if (matchesPair(a, b, cold, warm))       return "blue_poison_dart";
-    if (matchesPair(a, b, warm, temperate))  return "red_poison";
-    if (matchesPair(a, b, cold, temperate))  return "bumblebee";
+    if (matchesPair(a, b, cold, warm)) return "blue_poison_dart";
+    if (matchesPair(a, b, warm, temperate)) return "red_poison";
+    if (matchesPair(a, b, cold, temperate)) return "bumblebee";
 
     return null;
   }

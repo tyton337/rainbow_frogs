@@ -17,7 +17,8 @@ public class RainbowFrogspawnBlockEntityRenderer implements BlockEntityRenderer<
   private static final Identifier TEXTURE = new Identifier("rainbow_frogs", "textures/block/rainbow_frogspawn.png");
   private static final float Y = 0.09375f;
 
-  public RainbowFrogspawnBlockEntityRenderer(BlockEntityRendererFactory.Context context) {}
+  public RainbowFrogspawnBlockEntityRenderer(BlockEntityRendererFactory.Context context) {
+  }
 
   @Override
   public void render(RainbowFrogspawnBlockEntity entity, float tickDelta, MatrixStack matrices,
@@ -72,8 +73,8 @@ public class RainbowFrogspawnBlockEntityRenderer implements BlockEntityRenderer<
     int rgb = Color.HSBtoRGB(hue, 1.0f, 1.0f);
     return new float[]{
         ((rgb >> 16) & 0xFF) / 255.0f,
-        ((rgb >> 8)  & 0xFF) / 255.0f,
-        (rgb & 0xFF)          / 255.0f
+        ((rgb >> 8) & 0xFF) / 255.0f,
+        (rgb & 0xFF) / 255.0f
     };
   }
 }

@@ -1,17 +1,17 @@
 {
-	"required": true,
-	"package": "com.tyton.rainbow_frogs.mixin",
-	"compatibilityLevel": "JAVA_17",
-	"mixins": [
-		"FrogEggLayMixin",
-		"FrogspawnBlockMixin",
-		"RainbowFrogLootMixin",
-		"TadpoleEntityMixin"
-	],
-	"injectors": {
-		"defaultRequire": 1
-	},
-	"overwrites": {
-		"requireAnnotations": true
-	}
+  "required": true,
+  "package": "com.tyton.rainbow_frogs.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "FrogEggLayMixin",
+    "FrogspawnBlockMixin",
+    "RainbowFrogLootMixin",
+    "TadpoleEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
 }
